@@ -1,0 +1,6 @@
+print("INTRO CHECKER")
+name = input("what's your name?")
+print(f"Name: {name}")
+city = input("what's your city name?")
+print(f"City: {city}")
+print(f"hello, {name}: {city} is a nice city")
